@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tênis</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #111;
+      overflow: hidden;
+    }
+
+    #wave-container {
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="wave-container"></div>
+
+  <script src="DotwaveImages.js"></script>
+  <script>
+    const wave = new DotwaveImages('#wave-container', {
+      images: [
+        'tenis.png'
+      ],
+      dotSize: 50,         
+      gap: 80,             
+      waveSpeed: 0.03,     
+      waveAmplitude: 12,
+      mouseRadius: 160,    
+      mouseForce: 45,      
+      repel: true,         
+      borderColor: '#fff',
+      borderWidth: 2       
+    });
+  </script>
+
+</body>
+</html>
